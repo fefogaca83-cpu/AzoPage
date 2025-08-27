@@ -267,9 +267,12 @@ function App() {
         >
           
           <motion.h1 
-            className="text-5xl md:text-7xl font-bold mb-6 leading-tight"
+            className="text-[clamp(2.5rem,5vw,4.5rem)] md:text-[clamp(3rem,5vw,5.5rem)] font-bold leading-tight px-2 sm:px-4 text-center"
             variants={itemVariants}
+            
+          
           >
+
             <span className="block">Desenvolvimento de</span>
             <motion.span 
               className="block text-blue-300"
